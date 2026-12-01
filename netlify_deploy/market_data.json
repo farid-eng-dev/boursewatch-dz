@@ -992,10 +992,6 @@
     ],
     "index_history": [
         [
-            1638230400000,
-            1885.983
-        ],
-        [
             1638403200000,
             1893.954
         ],
@@ -4094,13 +4090,6 @@
         {
             "ticker": "AYRD",
             "name": "AYRADE",
-            "price": 830.0,
-            "volume": 1211,
-            "side": "Vente"
-        },
-        {
-            "ticker": "AYRD",
-            "name": "AYRADE",
             "price": 845.0,
             "volume": 2648,
             "side": "Vente"
@@ -4120,24 +4109,10 @@
             "side": "Vente"
         },
         {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1380.0,
-            "volume": 500,
-            "side": "Achat"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1440.0,
-            "volume": 200,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1402.0,
-            "volume": 1000,
+            "ticker": "AYRD",
+            "name": "AYRADE",
+            "price": 830.0,
+            "volume": 1211,
             "side": "Vente"
         },
         {
@@ -4190,18 +4165,25 @@
             "side": "Vente"
         },
         {
-            "ticker": "BIO",
-            "name": "BIOPHARM",
-            "price": 2522.0,
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1380.0,
+            "volume": 500,
+            "side": "Achat"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1440.0,
             "volume": 200,
             "side": "Vente"
         },
         {
-            "ticker": "BIO",
-            "name": "BIOPHARM",
-            "price": 2358.0,
-            "volume": 600,
-            "side": "Achat"
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1402.0,
+            "volume": 1000,
+            "side": "Vente"
         },
         {
             "ticker": "BIO",
@@ -4218,24 +4200,17 @@
             "side": "Achat"
         },
         {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1997.0,
-            "volume": 19975,
+            "ticker": "BIO",
+            "name": "BIOPHARM",
+            "price": 2522.0,
+            "volume": 200,
             "side": "Vente"
         },
         {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1994.0,
-            "volume": 10250,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1951.0,
-            "volume": 501,
+            "ticker": "BIO",
+            "name": "BIOPHARM",
+            "price": 2358.0,
+            "volume": 600,
             "side": "Achat"
         },
         {
@@ -4244,6 +4219,13 @@
             "price": 2000.0,
             "volume": 1350,
             "side": "Vente"
+        },
+        {
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 1951.0,
+            "volume": 501,
+            "side": "Achat"
         },
         {
             "ticker": "CPA",
@@ -4283,6 +4265,13 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 2020.0,
+            "volume": 100,
+            "side": "Vente"
+        },
+        {
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
             "price": 1992.0,
             "volume": 2344,
             "side": "Vente"
@@ -4290,22 +4279,15 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2020.0,
-            "volume": 100,
+            "price": 1997.0,
+            "volume": 19975,
             "side": "Vente"
         },
         {
-            "ticker": "AUR",
-            "name": "EGH El Aurassi",
-            "price": 360.0,
-            "volume": 50,
-            "side": "Vente"
-        },
-        {
-            "ticker": "AUR",
-            "name": "EGH El Aurassi",
-            "price": 345.0,
-            "volume": 1000,
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 1994.0,
+            "volume": 10250,
             "side": "Vente"
         },
         {
@@ -4320,6 +4302,20 @@
             "name": "EGH El Aurassi",
             "price": 350.0,
             "volume": 2000,
+            "side": "Vente"
+        },
+        {
+            "ticker": "AUR",
+            "name": "EGH El Aurassi",
+            "price": 360.0,
+            "volume": 50,
+            "side": "Vente"
+        },
+        {
+            "ticker": "AUR",
+            "name": "EGH El Aurassi",
+            "price": 345.0,
+            "volume": 1000,
             "side": "Vente"
         },
         {
