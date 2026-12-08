@@ -6,8 +6,8 @@
         "index_change": "-0,20%",
         "total_volume_equities": 12285,
         "total_value_equities": 22923667.0,
-        "total_volume_bonds": 3000,
-        "total_value_bonds": 2841300000.0,
+        "total_volume_bonds": 3668,
+        "total_value_bonds": 3481921150.0,
         "market_cap": 22171000000.0
     },
     "companies": {
@@ -991,10 +991,6 @@
         }
     ],
     "index_history": [
-        [
-            1638835200000,
-            1923.612
-        ],
         [
             1639008000000,
             1923.612
@@ -4080,13 +4076,6 @@
         {
             "ticker": "ALL",
             "name": "ALLIANCE ASSURANCES",
-            "price": 362.0,
-            "volume": 241,
-            "side": "Achat"
-        },
-        {
-            "ticker": "ALL",
-            "name": "ALLIANCE ASSURANCES",
             "price": 365.0,
             "volume": 1000,
             "side": "Achat"
@@ -4096,6 +4085,13 @@
             "name": "ALLIANCE ASSURANCES",
             "price": 360.0,
             "volume": 1880,
+            "side": "Achat"
+        },
+        {
+            "ticker": "ALL",
+            "name": "ALLIANCE ASSURANCES",
+            "price": 362.0,
+            "volume": 241,
             "side": "Achat"
         },
         {
@@ -4111,6 +4107,34 @@
             "price": 820.0,
             "volume": 500,
             "side": "Achat"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1393.0,
+            "volume": 100,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1420.0,
+            "volume": 3771,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1380.0,
+            "volume": 500,
+            "side": "Achat"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1401.0,
+            "volume": 36,
+            "side": "Vente"
         },
         {
             "ticker": "BDL",
@@ -4190,31 +4214,24 @@
             "side": "Vente"
         },
         {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1393.0,
-            "volume": 100,
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 1993.0,
+            "volume": 5650,
             "side": "Vente"
         },
         {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1420.0,
-            "volume": 3771,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1380.0,
-            "volume": 500,
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 1980.0,
+            "volume": 352,
             "side": "Achat"
         },
         {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1401.0,
-            "volume": 36,
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 2000.0,
+            "volume": 1600,
             "side": "Vente"
         },
         {
@@ -4227,15 +4244,15 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1992.0,
-            "volume": 2344,
+            "price": 2048.0,
+            "volume": 3000,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2048.0,
-            "volume": 3000,
+            "price": 1992.0,
+            "volume": 2344,
             "side": "Vente"
         },
         {
@@ -4278,27 +4295,6 @@
             "name": "CREDIT POPULAIRE D'ALGERIE",
             "price": 1997.0,
             "volume": 280,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1993.0,
-            "volume": 5650,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1980.0,
-            "volume": 352,
-            "side": "Achat"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2000.0,
-            "volume": 1600,
             "side": "Vente"
         },
         {
