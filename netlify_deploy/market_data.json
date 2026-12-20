@@ -1,13 +1,13 @@
 {
     "session": {
-        "date": "Jeudi 17  Décembre 2026",
+        "date": "Dimanche 20  Décembre 2026",
         "index_name": "Dzair Index",
         "index_value": 3801.124,
-        "index_change": "-0,26%",
-        "total_volume_equities": 1692,
-        "total_value_equities": 3308896.0,
-        "total_volume_bonds": 563,
-        "total_value_bonds": 548763460.0,
+        "index_change": "0,00%",
+        "total_volume_equities": 25897,
+        "total_value_equities": 40726401.0,
+        "total_volume_bonds": 2720,
+        "total_value_bonds": 2560526400.0,
         "market_cap": 22171000000.0
     },
     "companies": {
@@ -19,8 +19,8 @@
             "ipoYear": 2024,
             "ipoPrice": 2300,
             "currentPrice": 1980.0,
-            "change": "-0,45 %",
-            "open": 1989.0,
+            "change": "0,00 %",
+            "open": 1980.0,
             "close": 1980.0,
             "volume": 120,
             "value": 276000,
@@ -97,7 +97,7 @@
             "currentPrice": 1389.0,
             "change": "0,00 %",
             "open": 1389.0,
-            "close": null,
+            "close": 1389.0,
             "volume": 12000,
             "value": 16860000,
             "description": "La Banque du Développement Local (BDL) est une banque publique majeure introduite à la bourse d'Alger en 2024. Elle se concentre sur le financement du tissu industriel local, de l'artisanat, des PME ainsi que des services bancaires de proximité.",
@@ -135,7 +135,7 @@
             "currentPrice": 365.0,
             "change": "0,00 %",
             "open": 365.0,
-            "close": null,
+            "close": 365.0,
             "volume": 80,
             "value": 27600,
             "description": "Alliance Assurances est le pionnier des compagnies privées d'assurances cotées à la Bourse d'Alger. Elle fournit un catalogue complet d'offres de couverture (automobile, risques industriels, santé) pour les particuliers et le corporate.",
@@ -209,9 +209,9 @@
             "ipoYear": 1999,
             "ipoPrice": 400,
             "currentPrice": 327.0,
-            "change": "-4,94 %",
-            "open": 344.0,
-            "close": 327.0,
+            "change": "0,00 %",
+            "open": 327.0,
+            "close": null,
             "volume": 0,
             "value": 0,
             "description": "L'Entreprise de Gestion Hôtelière (EGH) El Aurassi gère le prestigieux Hôtel Aurassi à Alger. Introduite en 1999, la société tire ses revenus de l'hôtellerie d'affaires, des congrès officiels et des services haut de gamme de restauration.",
@@ -249,7 +249,7 @@
             "currentPrice": 829.0,
             "change": "0,00 %",
             "open": 829.0,
-            "close": 829.0,
+            "close": null,
             "volume": 20,
             "value": 16200,
             "description": "Ayrade est une société technologique dynamique introduite en 2026. Actrice majeure dans les solutions logicielles, d'hébergement web cloud et de transformation digitale en Algérie, elle vise à dynamiser le compartiment technologique de la bourse.",
@@ -991,10 +991,6 @@
         }
     ],
     "index_history": [
-        [
-            1639872000000,
-            1923.612
-        ],
         [
             1640044800000,
             1923.612
@@ -4074,21 +4070,18 @@
         [
             1797465600000,
             3801.124
+        ],
+        [
+            1797724800000,
+            3801.124
         ]
     ],
     "orders": [
         {
             "ticker": "ALL",
             "name": "ALLIANCE ASSURANCES",
-            "price": 366.0,
-            "volume": 70,
-            "side": "Achat"
-        },
-        {
-            "ticker": "ALL",
-            "name": "ALLIANCE ASSURANCES",
             "price": 365.0,
-            "volume": 1100,
+            "volume": 1056,
             "side": "Achat"
         },
         {
@@ -4101,15 +4094,15 @@
         {
             "ticker": "AYRD",
             "name": "AYRADE",
-            "price": 830.0,
-            "volume": 1500,
+            "price": 829.0,
+            "volume": 181,
             "side": "Vente"
         },
         {
             "ticker": "AYRD",
             "name": "AYRADE",
-            "price": 829.0,
-            "volume": 181,
+            "price": 830.0,
+            "volume": 1500,
             "side": "Vente"
         },
         {
@@ -4143,15 +4136,8 @@
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1384.0,
-            "volume": 2500,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1400.0,
-            "volume": 129912,
+            "volume": 125125,
             "side": "Vente"
         },
         {
@@ -4171,9 +4157,9 @@
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1389.0,
-            "volume": 214,
-            "side": "Vente"
+            "price": 1380.0,
+            "volume": 600,
+            "side": "Achat"
         },
         {
             "ticker": "BDL",
@@ -4181,13 +4167,6 @@
             "price": 1402.0,
             "volume": 1000,
             "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1380.0,
-            "volume": 500,
-            "side": "Achat"
         },
         {
             "ticker": "BDL",
@@ -4220,13 +4199,6 @@
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1385.0,
-            "volume": 2081,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1401.0,
             "volume": 570,
             "side": "Vente"
@@ -4249,35 +4221,35 @@
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
             "price": 1990.0,
-            "volume": 18711,
+            "volume": 17611,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2020.0,
-            "volume": 100,
+            "price": 2009.0,
+            "volume": 20,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
             "price": 1987.0,
-            "volume": 2057,
+            "volume": 2317,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1999.0,
-            "volume": 40050,
+            "price": 1998.0,
+            "volume": 20,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1952.0,
-            "volume": 30,
+            "price": 1950.0,
+            "volume": 2000,
             "side": "Achat"
         },
         {
@@ -4290,22 +4262,22 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2085.0,
-            "volume": 979,
+            "price": 2079.0,
+            "volume": 130,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
             "price": 1989.0,
-            "volume": 6798,
+            "volume": 7361,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2009.0,
-            "volume": 20,
+            "price": 2000.0,
+            "volume": 643,
             "side": "Vente"
         },
         {
@@ -4332,8 +4304,8 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2048.0,
-            "volume": 3000,
+            "price": 2020.0,
+            "volume": 100,
             "side": "Vente"
         },
         {
@@ -4346,43 +4318,22 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2000.0,
-            "volume": 600,
+            "price": 1999.0,
+            "volume": 40050,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1980.0,
-            "volume": 2543,
-            "side": "Vente"
+            "price": 1952.0,
+            "volume": 30,
+            "side": "Achat"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
             "price": 1994.0,
-            "volume": 10413,
-            "side": "Vente"
-        },
-        {
-            "ticker": "AUR",
-            "name": "EGH El Aurassi",
-            "price": 344.0,
-            "volume": 320,
-            "side": "Vente"
-        },
-        {
-            "ticker": "AUR",
-            "name": "EGH El Aurassi",
-            "price": 327.0,
-            "volume": 182,
-            "side": "Vente"
-        },
-        {
-            "ticker": "AUR",
-            "name": "EGH El Aurassi",
-            "price": 350.0,
-            "volume": 2000,
+            "volume": 9772,
             "side": "Vente"
         },
         {
@@ -4395,22 +4346,29 @@
         {
             "ticker": "AUR",
             "name": "EGH El Aurassi",
-            "price": 345.0,
-            "volume": 1000,
+            "price": 330.0,
+            "volume": 480,
             "side": "Vente"
         },
         {
             "ticker": "AUR",
             "name": "EGH El Aurassi",
-            "price": 330.0,
-            "volume": 480,
+            "price": 327.0,
+            "volume": 182,
             "side": "Vente"
         },
         {
             "ticker": "SAI",
             "name": "SAIDAL",
             "price": 450.0,
-            "volume": 7453,
+            "volume": 8453,
+            "side": "Achat"
+        },
+        {
+            "ticker": "SAI",
+            "name": "SAIDAL",
+            "price": 451.0,
+            "volume": 250,
             "side": "Achat"
         },
         {
@@ -4422,6 +4380,12 @@
         }
     ],
     "bulletins": [
+        {
+            "id": "105-26",
+            "date": "20/12/2026",
+            "file": "Avis919757339.pdf",
+            "title": "AVIS N°105-26 Portant modulation des écarts maximaux"
+        },
         {
             "id": "104-26",
             "date": "15/12/2026",
@@ -4469,12 +4433,6 @@
             "date": "03/12/2026",
             "file": "Avis274898451.pdf",
             "title": "Avis 97-26 Portant modulation des écarts maximaux"
-        },
-        {
-            "id": "96-26",
-            "date": "03/12/2026",
-            "file": "Avis321805481.pdf",
-            "title": "AVIS N°96-26 Portant suspension de la cotation du titre Biopharm"
         }
     ]
 }
