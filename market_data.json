@@ -6,8 +6,8 @@
         "index_change": "0,00%",
         "total_volume_equities": 25897,
         "total_value_equities": 40726401.0,
-        "total_volume_bonds": 2720,
-        "total_value_bonds": 2560526400.0,
+        "total_volume_bonds": 2310,
+        "total_value_bonds": 2207321800.0,
         "market_cap": 22171000000.0
     },
     "companies": {
@@ -991,10 +991,6 @@
         }
     ],
     "index_history": [
-        [
-            1640044800000,
-            1923.612
-        ],
         [
             1640217600000,
             1923.612
