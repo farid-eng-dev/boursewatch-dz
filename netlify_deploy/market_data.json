@@ -6,8 +6,8 @@
         "index_change": "-0,26%",
         "total_volume_equities": 2221,
         "total_value_equities": 3790968.0,
-        "total_volume_bonds": 2000,
-        "total_value_bonds": 1935600000.0,
+        "total_volume_bonds": 500,
+        "total_value_bonds": 438490000.0,
         "market_cap": 22171000000.0
     },
     "companies": {
@@ -792,7 +792,7 @@
             "open": 87.392,
             "close": 87.392,
             "change": "0,00 %",
-            "coupon": "6.5",
+            "coupon": "6.50%",
             "issueDate": "24/07/2024",
             "maturityDate": "28/07/2039",
             "encours": "4 200,00"
@@ -804,7 +804,7 @@
             "open": 91.26,
             "close": 91.26,
             "change": "0,00 %",
-            "coupon": "5%",
+            "coupon": "5.00%",
             "issueDate": "01/09/2024",
             "maturityDate": "01/09/2031",
             "encours": "104 476,00"
@@ -816,7 +816,7 @@
             "open": 87.224,
             "close": 87.224,
             "change": "0,00 %",
-            "coupon": "6.5",
+            "coupon": "6.50%",
             "issueDate": "25/09/2024",
             "maturityDate": "29/09/2039",
             "encours": "42 818,00"
@@ -840,7 +840,7 @@
             "open": 91.27,
             "close": 91.27,
             "change": "0,00 %",
-            "coupon": "5.75",
+            "coupon": "5.75%",
             "issueDate": "18/12/2024",
             "maturityDate": "22/12/2034",
             "encours": "50 550,00"
@@ -987,14 +987,22 @@
             "coupon": "5.00%",
             "issueDate": "04/11/2026",
             "maturityDate": "08/11/2033",
-            "encours": "25 910,00"
+            "encours": "90 490,00"
+        },
+        {
+            "ticker": "O151241",
+            "name": "O.A.T  15 ans",
+            "isin": "DZ0000700850",
+            "open": 87.162,
+            "close": 87.162,
+            "change": "0,00 %",
+            "coupon": "6.50%",
+            "issueDate": "09/12/2026",
+            "maturityDate": "13/12/2041",
+            "encours": "10 500,00"
         }
     ],
     "index_history": [
-        [
-            1640217600000,
-            1923.612
-        ],
         [
             1640476800000,
             1923.612
@@ -4080,13 +4088,6 @@
         {
             "ticker": "ALL",
             "name": "ALLIANCE ASSURANCES",
-            "price": 370.0,
-            "volume": 544,
-            "side": "Vente"
-        },
-        {
-            "ticker": "ALL",
-            "name": "ALLIANCE ASSURANCES",
             "price": 365.0,
             "volume": 1056,
             "side": "Achat"
@@ -4097,6 +4098,13 @@
             "price": 360.0,
             "volume": 2580,
             "side": "Achat"
+        },
+        {
+            "ticker": "ALL",
+            "name": "ALLIANCE ASSURANCES",
+            "price": 370.0,
+            "volume": 544,
+            "side": "Vente"
         },
         {
             "ticker": "AYRD",
@@ -4110,20 +4118,6 @@
             "name": "AYRADE",
             "price": 829.0,
             "volume": 181,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1391.0,
-            "volume": 200,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1420.0,
-            "volume": 3786,
             "side": "Vente"
         },
         {
@@ -4211,11 +4205,18 @@
             "side": "Vente"
         },
         {
-            "ticker": "BIO",
-            "name": "BIOPHARM",
-            "price": 2522.0,
-            "volume": 4037,
-            "side": "Achat"
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1391.0,
+            "volume": 200,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1420.0,
+            "volume": 3786,
+            "side": "Vente"
         },
         {
             "ticker": "BIO",
@@ -4225,18 +4226,18 @@
             "side": "Achat"
         },
         {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1997.0,
-            "volume": 50,
-            "side": "Vente"
+            "ticker": "BIO",
+            "name": "BIOPHARM",
+            "price": 2522.0,
+            "volume": 4037,
+            "side": "Achat"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1985.0,
-            "volume": 12444,
-            "side": "Vente"
+            "price": 1952.0,
+            "volume": 30,
+            "side": "Achat"
         },
         {
             "ticker": "CPA",
@@ -4255,9 +4256,9 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1952.0,
-            "volume": 30,
-            "side": "Achat"
+            "price": 1988.0,
+            "volume": 6000,
+            "side": "Vente"
         },
         {
             "ticker": "CPA",
@@ -4269,8 +4270,8 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1988.0,
-            "volume": 6000,
+            "price": 1980.0,
+            "volume": 8354,
             "side": "Vente"
         },
         {
@@ -4283,9 +4284,9 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1980.0,
-            "volume": 8354,
-            "side": "Vente"
+            "price": 1950.0,
+            "volume": 2501,
+            "side": "Achat"
         },
         {
             "ticker": "CPA",
@@ -4304,9 +4305,9 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1950.0,
-            "volume": 2501,
-            "side": "Achat"
+            "price": 1987.0,
+            "volume": 2317,
+            "side": "Vente"
         },
         {
             "ticker": "CPA",
@@ -4318,8 +4319,8 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1987.0,
-            "volume": 2317,
+            "price": 1979.0,
+            "volume": 46,
             "side": "Vente"
         },
         {
@@ -4339,9 +4340,9 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1979.0,
-            "volume": 46,
-            "side": "Vente"
+            "price": 1900.0,
+            "volume": 50,
+            "side": "Achat"
         },
         {
             "ticker": "CPA",
@@ -4360,9 +4361,16 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1900.0,
+            "price": 1985.0,
+            "volume": 12444,
+            "side": "Vente"
+        },
+        {
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 1997.0,
             "volume": 50,
-            "side": "Achat"
+            "side": "Vente"
         },
         {
             "ticker": "AUR",
@@ -4412,7 +4420,7 @@
             "id": "106-26",
             "date": "22/12/2026",
             "file": "Avis969366909.pdf",
-            "title": "AVIS N°106-26 Portant ouverture de l'introduction du titre CSC EXPERTISE SPA"
+            "title": "AVIS N°106-26 Portant ouverture de l'introduction du titre CSC Expertise SPA"
         },
         {
             "id": "105-26",
