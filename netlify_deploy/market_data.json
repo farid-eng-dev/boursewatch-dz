@@ -1,13 +1,13 @@
 {
     "session": {
-        "date": "Jeudi 24  Décembre 2026",
+        "date": "Dimanche 27  Décembre 2026",
         "index_name": "Dzair Index",
-        "index_value": 3812.194,
-        "index_change": "0,55%",
-        "total_volume_equities": 56788,
-        "total_value_equities": 99137660.0,
-        "total_volume_bonds": 94,
-        "total_value_bonds": 88308300.0,
+        "index_value": 3811.468,
+        "index_change": "-0,02%",
+        "total_volume_equities": 7881,
+        "total_value_equities": 11609762.0,
+        "total_volume_bonds": 4860,
+        "total_value_bonds": 4519356070.0,
         "market_cap": 22171000000.0
     },
     "companies": {
@@ -18,10 +18,10 @@
             "sectorKey": "Bancaire",
             "ipoYear": 2024,
             "ipoPrice": 2300,
-            "currentPrice": 1985.0,
-            "change": "0,30 %",
-            "open": 1979.0,
-            "close": 1985.0,
+            "currentPrice": 1987.0,
+            "change": "0,10 %",
+            "open": 1985.0,
+            "close": 1987.0,
             "volume": 120,
             "value": 276000,
             "description": "Le Crédit Populaire d'Algérie (CPA) est l'une des plus importantes institutions bancaires publiques en Algérie. Son introduction en bourse en 2024 a constitué la plus grande opération historique de la place d'Alger, ouvrant avec succès 30% de son capital au public.",
@@ -94,10 +94,10 @@
             "sectorKey": "Bancaire",
             "ipoYear": 2024,
             "ipoPrice": 1400,
-            "currentPrice": 1395.0,
-            "change": "+1,09 %",
-            "open": 1380.0,
-            "close": 1395.0,
+            "currentPrice": 1392.0,
+            "change": "-0,22 %",
+            "open": 1395.0,
+            "close": 1392.0,
             "volume": 12000,
             "value": 16860000,
             "description": "La Banque du Développement Local (BDL) est une banque publique majeure introduite à la bourse d'Alger en 2024. Elle se concentre sur le financement du tissu industriel local, de l'artisanat, des PME ainsi que des services bancaires de proximité.",
@@ -246,10 +246,10 @@
             "sectorKey": "Technologie",
             "ipoYear": 2026,
             "ipoPrice": 800,
-            "currentPrice": 829.0,
-            "change": "0,00 %",
+            "currentPrice": 830.0,
+            "change": "0,12 %",
             "open": 829.0,
-            "close": null,
+            "close": 830.0,
             "volume": 20,
             "value": 16200,
             "description": "Ayrade est une société technologique dynamique introduite en 2026. Actrice majeure dans les solutions logicielles, d'hébergement web cloud et de transformation digitale en Algérie, elle vise à dynamiser le compartiment technologique de la bourse.",
@@ -1003,10 +1003,6 @@
         }
     ],
     "index_history": [
-        [
-            1640476800000,
-            1923.612
-        ],
         [
             1640649600000,
             1923.612
@@ -4086,6 +4082,10 @@
         [
             1798070400000,
             3812.194
+        ],
+        [
+            1798329600000,
+            3811.468
         ]
     ],
     "orders": [
@@ -4093,7 +4093,7 @@
             "ticker": "ALL",
             "name": "ALLIANCE ASSURANCES",
             "price": 365.0,
-            "volume": 1056,
+            "volume": 100,
             "side": "Achat"
         },
         {
@@ -4104,24 +4104,38 @@
             "side": "Achat"
         },
         {
-            "ticker": "AYRD",
-            "name": "AYRADE",
-            "price": 815.0,
-            "volume": 1002,
-            "side": "Achat"
-        },
-        {
-            "ticker": "AYRD",
-            "name": "AYRADE",
-            "price": 830.0,
-            "volume": 1500,
+            "ticker": "ALL",
+            "name": "ALLIANCE ASSURANCES",
+            "price": 372.0,
+            "volume": 1444,
             "side": "Vente"
         },
         {
             "ticker": "AYRD",
             "name": "AYRADE",
-            "price": 829.0,
-            "volume": 181,
+            "price": 830.0,
+            "volume": 1383,
+            "side": "Vente"
+        },
+        {
+            "ticker": "AYRD",
+            "name": "AYRADE",
+            "price": 815.0,
+            "volume": 1000,
+            "side": "Achat"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1392.0,
+            "volume": 920,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1420.0,
+            "volume": 215,
             "side": "Vente"
         },
         {
@@ -4135,7 +4149,7 @@
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1398.0,
-            "volume": 300,
+            "volume": 2089,
             "side": "Vente"
         },
         {
@@ -4148,6 +4162,13 @@
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1390.0,
+            "volume": 5200,
+            "side": "Achat"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1410.0,
             "volume": 4900,
             "side": "Vente"
@@ -4156,35 +4177,21 @@
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1400.0,
-            "volume": 116409,
+            "volume": 114071,
             "side": "Vente"
         },
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1390.0,
-            "volume": 5200,
-            "side": "Achat"
+            "price": 1397.0,
+            "volume": 3697,
+            "side": "Vente"
         },
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1430.0,
             "volume": 3000,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1402.0,
-            "volume": 1000,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1399.0,
-            "volume": 80,
             "side": "Vente"
         },
         {
@@ -4197,16 +4204,23 @@
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1420.0,
-            "volume": 215,
+            "price": 1402.0,
+            "volume": 1000,
             "side": "Vente"
         },
         {
-            "ticker": "BIO",
-            "name": "BIOPHARM",
-            "price": 2500.0,
-            "volume": 3800,
-            "side": "Achat"
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1399.0,
+            "volume": 437,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1464.0,
+            "volume": 400,
+            "side": "Vente"
         },
         {
             "ticker": "BIO",
@@ -4216,38 +4230,24 @@
             "side": "Achat"
         },
         {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1980.0,
-            "volume": 25,
+            "ticker": "BIO",
+            "name": "BIOPHARM",
+            "price": 2500.0,
+            "volume": 3800,
             "side": "Achat"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1998.0,
-            "volume": 20,
+            "price": 1989.0,
+            "volume": 10938,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1992.0,
-            "volume": 2304,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1988.0,
-            "volume": 6000,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2000.0,
-            "volume": 743,
+            "price": 2084.0,
+            "volume": 130,
             "side": "Vente"
         },
         {
@@ -4260,36 +4260,29 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1997.0,
-            "volume": 50,
+            "price": 1999.0,
+            "volume": 40050,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1990.0,
-            "volume": 17376,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2020.0,
+            "price": 1993.0,
             "volume": 100,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1987.0,
-            "volume": 2057,
+            "price": 1988.0,
+            "volume": 16375,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1999.0,
-            "volume": 40050,
+            "price": 2009.0,
+            "volume": 20,
             "side": "Vente"
         },
         {
@@ -4302,22 +4295,36 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1993.0,
-            "volume": 1491,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1989.0,
-            "volume": 10044,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2009.0,
+            "price": 1998.0,
             "volume": 20,
+            "side": "Vente"
+        },
+        {
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 1990.0,
+            "volume": 18376,
+            "side": "Vente"
+        },
+        {
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 1987.0,
+            "volume": 1199,
+            "side": "Vente"
+        },
+        {
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 2000.0,
+            "volume": 743,
+            "side": "Vente"
+        },
+        {
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 1997.0,
+            "volume": 50,
             "side": "Vente"
         },
         {
@@ -4344,15 +4351,15 @@
         {
             "ticker": "SAI",
             "name": "SAIDAL",
-            "price": 451.0,
-            "volume": 250,
+            "price": 450.0,
+            "volume": 6285,
             "side": "Achat"
         },
         {
             "ticker": "SAI",
             "name": "SAIDAL",
-            "price": 450.0,
-            "volume": 6618,
+            "price": 451.0,
+            "volume": 250,
             "side": "Achat"
         },
         {
@@ -4364,6 +4371,12 @@
         }
     ],
     "bulletins": [
+        {
+            "id": "108-26",
+            "date": "27/12/2026",
+            "file": "Avis1767422183.pdf",
+            "title": "AVIS N°108-26 Portant modulation des écarts maximaux"
+        },
         {
             "id": "107-26",
             "date": "24/12/2026",
@@ -4411,12 +4424,6 @@
             "date": "08/12/2026",
             "file": "Avis341711526.pdf",
             "title": "AVIS N°100-26 Portant reprise de cotation du titre Biopharm"
-        },
-        {
-            "id": "99-26",
-            "date": "06/12/2026",
-            "file": "Avis1494593083.pdf",
-            "title": "AVIS N°99-26 Portant modulation des écarts maximaux"
         }
     ]
 }
