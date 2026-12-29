@@ -1,13 +1,13 @@
 {
     "session": {
-        "date": "Dimanche 27  Décembre 2026",
+        "date": "Mardi 29  Décembre 2026",
         "index_name": "Dzair Index",
-        "index_value": 3811.468,
-        "index_change": "-0,02%",
-        "total_volume_equities": 7881,
-        "total_value_equities": 11609762.0,
-        "total_volume_bonds": 3250,
-        "total_value_bonds": 3084130100.0,
+        "index_value": 3832.959,
+        "index_change": "0,56%",
+        "total_volume_equities": 76153,
+        "total_value_equities": 143367200.0,
+        "total_volume_bonds": 3112,
+        "total_value_bonds": 3009445080.0,
         "market_cap": 22171000000.0
     },
     "companies": {
@@ -18,10 +18,10 @@
             "sectorKey": "Bancaire",
             "ipoYear": 2024,
             "ipoPrice": 2300,
-            "currentPrice": 1987.0,
-            "change": "0,10 %",
-            "open": 1985.0,
-            "close": 1987.0,
+            "currentPrice": 2000.0,
+            "change": "0,65 %",
+            "open": 1987.0,
+            "close": 2000.0,
             "volume": 120,
             "value": 276000,
             "description": "Le Crédit Populaire d'Algérie (CPA) est l'une des plus importantes institutions bancaires publiques en Algérie. Son introduction en bourse en 2024 a constitué la plus grande opération historique de la place d'Alger, ouvrant avec succès 30% de son capital au public.",
@@ -94,10 +94,10 @@
             "sectorKey": "Bancaire",
             "ipoYear": 2024,
             "ipoPrice": 1400,
-            "currentPrice": 1392.0,
-            "change": "-0,22 %",
-            "open": 1395.0,
-            "close": 1392.0,
+            "currentPrice": 1400.0,
+            "change": "0,57 %",
+            "open": 1392.0,
+            "close": 1400.0,
             "volume": 12000,
             "value": 16860000,
             "description": "La Banque du Développement Local (BDL) est une banque publique majeure introduite à la bourse d'Alger en 2024. Elle se concentre sur le financement du tissu industriel local, de l'artisanat, des PME ainsi que des services bancaires de proximité.",
@@ -247,8 +247,8 @@
             "ipoYear": 2026,
             "ipoPrice": 800,
             "currentPrice": 830.0,
-            "change": "0,12 %",
-            "open": 829.0,
+            "change": "0,00 %",
+            "open": 830.0,
             "close": 830.0,
             "volume": 20,
             "value": 16200,
@@ -4082,9 +4082,20 @@
         [
             1798329600000,
             3811.468
+        ],
+        [
+            1798502400000,
+            3832.959
         ]
     ],
     "orders": [
+        {
+            "ticker": "ALL",
+            "name": "ALLIANCE ASSURANCES",
+            "price": 360.0,
+            "volume": 2000,
+            "side": "Achat"
+        },
         {
             "ticker": "ALL",
             "name": "ALLIANCE ASSURANCES",
@@ -4100,13 +4111,6 @@
             "side": "Achat"
         },
         {
-            "ticker": "ALL",
-            "name": "ALLIANCE ASSURANCES",
-            "price": 360.0,
-            "volume": 2000,
-            "side": "Achat"
-        },
-        {
             "ticker": "AYRD",
             "name": "AYRADE",
             "price": 815.0,
@@ -4117,91 +4121,7 @@
             "ticker": "AYRD",
             "name": "AYRADE",
             "price": 830.0,
-            "volume": 1383,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1400.0,
-            "volume": 114071,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1397.0,
-            "volume": 3697,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1430.0,
-            "volume": 3000,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1380.0,
-            "volume": 101,
-            "side": "Achat"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1402.0,
-            "volume": 1000,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1399.0,
-            "volume": 437,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1464.0,
-            "volume": 400,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1392.0,
-            "volume": 920,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1420.0,
-            "volume": 215,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1401.0,
-            "volume": 570,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1398.0,
-            "volume": 2089,
-            "side": "Vente"
-        },
-        {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1445.0,
-            "volume": 2950,
+            "volume": 1323,
             "side": "Vente"
         },
         {
@@ -4214,8 +4134,64 @@
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1450.0,
+            "volume": 1034,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1420.0,
+            "volume": 215,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1400.0,
+            "volume": 104154,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1380.0,
+            "volume": 91,
+            "side": "Achat"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1445.0,
+            "volume": 2950,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1410.0,
             "volume": 4900,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1395.0,
+            "volume": 6481,
+            "side": "Achat"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1430.0,
+            "volume": 3000,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1401.0,
+            "volume": 570,
             "side": "Vente"
         },
         {
@@ -4228,65 +4204,16 @@
         {
             "ticker": "BIO",
             "name": "BIOPHARM",
+            "price": 2523.0,
+            "volume": 24,
+            "side": "Achat"
+        },
+        {
+            "ticker": "BIO",
+            "name": "BIOPHARM",
             "price": 2522.0,
-            "volume": 4037,
+            "volume": 3996,
             "side": "Achat"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1950.0,
-            "volume": 2501,
-            "side": "Achat"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1998.0,
-            "volume": 20,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1990.0,
-            "volume": 18376,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1987.0,
-            "volume": 1199,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2000.0,
-            "volume": 743,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1997.0,
-            "volume": 50,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1989.0,
-            "volume": 10938,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2084.0,
-            "volume": 130,
-            "side": "Vente"
         },
         {
             "ticker": "CPA",
@@ -4298,23 +4225,16 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1999.0,
-            "volume": 40050,
+            "price": 2084.0,
+            "volume": 130,
             "side": "Vente"
         },
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1993.0,
-            "volume": 100,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 1988.0,
-            "volume": 16375,
-            "side": "Vente"
+            "price": 1950.0,
+            "volume": 2501,
+            "side": "Achat"
         },
         {
             "ticker": "CPA",
@@ -4355,18 +4275,17 @@
             "ticker": "SAI",
             "name": "SAIDAL",
             "price": 450.0,
-            "volume": 6285,
+            "volume": 3967,
             "side": "Achat"
-        },
-        {
-            "ticker": "TS30",
-            "name": "TOSYALI ALGERIE",
-            "price": 100.0,
-            "volume": 500,
-            "side": "Vente"
         }
     ],
     "bulletins": [
+        {
+            "id": "109-26",
+            "date": "29/12/2026",
+            "file": "Avis2084031626.pdf",
+            "title": "AVIS N°109-26 Portant modulation des écarts maximaux"
+        },
         {
             "id": "108-26",
             "date": "27/12/2026",
@@ -4414,12 +4333,6 @@
             "date": "08/12/2026",
             "file": "Avis652639705.pdf",
             "title": "AVIS N°101-26 Portant modulation des écarts maximaux"
-        },
-        {
-            "id": "100-26",
-            "date": "08/12/2026",
-            "file": "Avis341711526.pdf",
-            "title": "AVIS N°100-26 Portant reprise de cotation du titre Biopharm"
         }
     ]
 }
