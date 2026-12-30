@@ -6,8 +6,8 @@
         "index_change": "0,56%",
         "total_volume_equities": 76153,
         "total_value_equities": 143367200.0,
-        "total_volume_bonds": 3112,
-        "total_value_bonds": 3009445080.0,
+        "total_volume_bonds": 3480,
+        "total_value_bonds": 3250127400.0,
         "market_cap": 22171000000.0
     },
     "companies": {
@@ -1003,10 +1003,6 @@
         }
     ],
     "index_history": [
-        [
-            1640822400000,
-            1923.612
-        ],
         [
             1641081600000,
             1923.612
@@ -4127,6 +4123,13 @@
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1401.0,
+            "volume": 570,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1390.0,
             "volume": 5200,
             "side": "Achat"
@@ -4188,13 +4191,6 @@
             "side": "Vente"
         },
         {
-            "ticker": "BDL",
-            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
-            "price": 1401.0,
-            "volume": 570,
-            "side": "Vente"
-        },
-        {
             "ticker": "BIO",
             "name": "BIOPHARM",
             "price": 2500.0,
@@ -4218,6 +4214,13 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 2009.0,
+            "volume": 20,
+            "side": "Vente"
+        },
+        {
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
             "price": 1952.0,
             "volume": 30,
             "side": "Achat"
@@ -4235,13 +4238,6 @@
             "price": 1950.0,
             "volume": 2501,
             "side": "Achat"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2009.0,
-            "volume": 20,
-            "side": "Vente"
         },
         {
             "ticker": "AUR",
@@ -4267,15 +4263,15 @@
         {
             "ticker": "SAI",
             "name": "SAIDAL",
-            "price": 451.0,
-            "volume": 250,
+            "price": 450.0,
+            "volume": 3967,
             "side": "Achat"
         },
         {
             "ticker": "SAI",
             "name": "SAIDAL",
-            "price": 450.0,
-            "volume": 3967,
+            "price": 451.0,
+            "volume": 250,
             "side": "Achat"
         }
     ],
