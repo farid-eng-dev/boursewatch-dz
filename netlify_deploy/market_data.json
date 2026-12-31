@@ -1,13 +1,13 @@
 {
     "session": {
-        "date": "Mardi 29  Décembre 2026",
+        "date": "Jeudi 31  Décembre 2026",
         "index_name": "Dzair Index",
-        "index_value": 3832.959,
-        "index_change": "0,56%",
-        "total_volume_equities": 76153,
-        "total_value_equities": 143367200.0,
-        "total_volume_bonds": 3480,
-        "total_value_bonds": 3250127400.0,
+        "index_value": 3939.481,
+        "index_change": "2,78%",
+        "total_volume_equities": 90721,
+        "total_value_equities": 165869900.0,
+        "total_volume_bonds": 2013,
+        "total_value_bonds": 1806040050.0,
         "market_cap": 22171000000.0
     },
     "companies": {
@@ -18,10 +18,10 @@
             "sectorKey": "Bancaire",
             "ipoYear": 2024,
             "ipoPrice": 2300,
-            "currentPrice": 2000.0,
-            "change": "0,65 %",
-            "open": 1987.0,
-            "close": 2000.0,
+            "currentPrice": 2100.0,
+            "change": "+5,00 %",
+            "open": 2000.0,
+            "close": 2100.0,
             "volume": 120,
             "value": 276000,
             "description": "Le Crédit Populaire d'Algérie (CPA) est l'une des plus importantes institutions bancaires publiques en Algérie. Son introduction en bourse en 2024 a constitué la plus grande opération historique de la place d'Alger, ouvrant avec succès 30% de son capital au public.",
@@ -95,8 +95,8 @@
             "ipoYear": 2024,
             "ipoPrice": 1400,
             "currentPrice": 1400.0,
-            "change": "0,57 %",
-            "open": 1392.0,
+            "change": "0,00 %",
+            "open": 1400.0,
             "close": 1400.0,
             "volume": 12000,
             "value": 16860000,
@@ -132,10 +132,10 @@
             "sectorKey": "Assurances",
             "ipoYear": 2010,
             "ipoPrice": 830,
-            "currentPrice": 365.0,
-            "change": "0,00 %",
+            "currentPrice": 372.0,
+            "change": "+1,92 %",
             "open": 365.0,
-            "close": null,
+            "close": 372.0,
             "volume": 80,
             "value": 27600,
             "description": "Alliance Assurances est le pionnier des compagnies privées d'assurances cotées à la Bourse d'Alger. Elle fournit un catalogue complet d'offres de couverture (automobile, risques industriels, santé) pour les particuliers et le corporate.",
@@ -246,10 +246,10 @@
             "sectorKey": "Technologie",
             "ipoYear": 2026,
             "ipoPrice": 800,
-            "currentPrice": 830.0,
-            "change": "0,00 %",
+            "currentPrice": 815.0,
+            "change": "-1,81 %",
             "open": 830.0,
-            "close": 830.0,
+            "close": 815.0,
             "volume": 20,
             "value": 16200,
             "description": "Ayrade est une société technologique dynamique introduite en 2026. Actrice majeure dans les solutions logicielles, d'hébergement web cloud et de transformation digitale en Algérie, elle vise à dynamiser le compartiment technologique de la bourse.",
@@ -4082,23 +4082,13 @@
         [
             1798502400000,
             3832.959
+        ],
+        [
+            1798675200000,
+            3939.481
         ]
     ],
     "orders": [
-        {
-            "ticker": "ALL",
-            "name": "ALLIANCE ASSURANCES",
-            "price": 360.0,
-            "volume": 2000,
-            "side": "Achat"
-        },
-        {
-            "ticker": "ALL",
-            "name": "ALLIANCE ASSURANCES",
-            "price": 372.0,
-            "volume": 1444,
-            "side": "Vente"
-        },
         {
             "ticker": "ALL",
             "name": "ALLIANCE ASSURANCES",
@@ -4107,11 +4097,18 @@
             "side": "Achat"
         },
         {
+            "ticker": "ALL",
+            "name": "ALLIANCE ASSURANCES",
+            "price": 360.0,
+            "volume": 2000,
+            "side": "Achat"
+        },
+        {
             "ticker": "AYRD",
             "name": "AYRADE",
             "price": 815.0,
-            "volume": 1000,
-            "side": "Achat"
+            "volume": 400,
+            "side": "Vente"
         },
         {
             "ticker": "AYRD",
@@ -4152,7 +4149,7 @@
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1400.0,
-            "volume": 104154,
+            "volume": 103208,
             "side": "Vente"
         },
         {
@@ -4186,6 +4183,13 @@
         {
             "ticker": "BDL",
             "name": "BANQUE DE DEVELOPPEMENT LOCAL",
+            "price": 1461.0,
+            "volume": 400,
+            "side": "Vente"
+        },
+        {
+            "ticker": "BDL",
+            "name": "BANQUE DE DEVELOPPEMENT LOCAL",
             "price": 1430.0,
             "volume": 3000,
             "side": "Vente"
@@ -4200,23 +4204,9 @@
         {
             "ticker": "BIO",
             "name": "BIOPHARM",
-            "price": 2523.0,
-            "volume": 24,
-            "side": "Achat"
-        },
-        {
-            "ticker": "BIO",
-            "name": "BIOPHARM",
             "price": 2522.0,
-            "volume": 3996,
+            "volume": 4020,
             "side": "Achat"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2009.0,
-            "volume": 20,
-            "side": "Vente"
         },
         {
             "ticker": "CPA",
@@ -4228,23 +4218,16 @@
         {
             "ticker": "CPA",
             "name": "CREDIT POPULAIRE D'ALGERIE",
-            "price": 2084.0,
-            "volume": 130,
-            "side": "Vente"
-        },
-        {
-            "ticker": "CPA",
-            "name": "CREDIT POPULAIRE D'ALGERIE",
             "price": 1950.0,
             "volume": 2501,
             "side": "Achat"
         },
         {
-            "ticker": "AUR",
-            "name": "EGH El Aurassi",
-            "price": 327.0,
-            "volume": 182,
-            "side": "Vente"
+            "ticker": "CPA",
+            "name": "CREDIT POPULAIRE D'ALGERIE",
+            "price": 1987.0,
+            "volume": 25,
+            "side": "Achat"
         },
         {
             "ticker": "AUR",
@@ -4258,6 +4241,13 @@
             "name": "EGH El Aurassi",
             "price": 330.0,
             "volume": 480,
+            "side": "Vente"
+        },
+        {
+            "ticker": "AUR",
+            "name": "EGH El Aurassi",
+            "price": 327.0,
+            "volume": 182,
             "side": "Vente"
         },
         {
